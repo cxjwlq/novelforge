@@ -1,0 +1,76 @@
+schema_version: 1
+meta:
+  title: 黑水镇档案
+  premise: 一个替人处理“旧档案”的年轻人，在暴雨封路的小镇里发现自己的名字早被写进了三十年前的失踪名单。
+  genre: 现实悬疑
+  target_chapters: 5
+  pov: 第三人称限知（林昭）
+style:
+  voice: 冷峻、克制，少形容词，多动作与对白
+  tone: 压迫感逐章加重
+  banned_phrases:
+    - 仿佛
+    - 空气仿佛凝固
+    - 命运的齿轮
+world:
+  summary: 1990 年代末的南方山城，暴雨季。镇子靠一座水库与外界相连，旧邮局里存档着几代人的原始档案。
+  rules:
+    - 没有超自然元素，所有悬念都有现实解释
+    - 档案一旦被调阅，就会留下签字记录
+  locations:
+    - 黑水镇邮政所
+    - 水库大坝
+    - 老井巷 7 号
+characters:
+  - id: linzhao
+    name: 林昭
+    role: protagonist
+    desire: 弄清自己的名字为什么出现在三十年前的失踪名单上
+    flaw: 习惯用整理档案的方式逃避与人打交道
+    arc: 从相信记录到意识到记录也会说谎
+  - id: zhou
+    name: 周叔
+    role: supporting
+    desire: 守住镇上的旧秘密
+    flaw: 沉默到近乎残忍
+    arc: 从阻拦到交出最后一份原始手抄页
+  - id: shen
+    name: 沈雨
+    role: supporting
+    desire: 离开镇子
+    flaw: 急躁，容易冲动行事
+    arc: 从旁观到成为关键证人
+systems: []
+stages:
+  - id: stage_01
+    title: 第一卷 雨中来客
+    goal: 林昭接下整理旧档案的活，触发第一条线索
+    arcs:
+      - id: arc_01
+        title: 封路
+        summary: 林昭抵达黑水镇，发现邮局在等一个从未寄出的包裹
+        chapters:
+          - index: 1
+            title: 雨夜来客
+            outline: 暴雨封路，林昭被迫留宿；邮局柜台下压着写有他名字的旧信封。
+          - index: 2
+            title: 名单
+            outline: 他翻出 1996 年的失踪登记簿，自己的名字排在第七位。
+          - index: 3
+            title: 签字
+            outline: 调阅档案必须签字，他签下名字后才看懂旁边那行小字。
+      - id: arc_02
+        title: 井底
+        summary: 水库放水，老井巷露出一口被填平的老井
+        chapters:
+          - index: 4
+            title: 水落
+            outline: 大坝检修放水，街坊们盯着井口沉默不语。
+          - index: 5
+            title: 回声
+            outline: 沈雨在井底捞出一只铁盒，盒里是周叔年轻时的字迹。
+rules:
+  - id: no_ai_tone
+    text: 禁止使用“仿佛”“空气凝固”一类套话，情绪用动作和停顿表达。
+  - id: clue_first
+    text: 每章至少推进一条可核查的线索，章末必须留下一个具体问题。

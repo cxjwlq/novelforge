@@ -1,0 +1,30 @@
+novelforge
+Copyright (C) 2026 novelforge contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+LICENSE file for the full text.
+
+--------------------------------------------------------------------------------
+第三方项目归属（Upstream attribution）
+
+novelforge 通过子进程与文件契约调用以下上游项目，不复制其源码到本仓库：
+
+1. ainovel-cli (https://github.com/voocel/ainovel-cli)
+   License: Apache-2.0
+   用途: 长篇写作引擎（headless 模式），M1 起由 adapters/ainovel.py 调用。
+   若未来引入其源码（例如 fork 增加 --bible 硬约束模式），须保留
+   Apache-2.0 的 LICENSE 与 NOTICE 声明。
+
+2. harnessNovel (https://github.com/XTmingyue/harnessNovel)
+   License: GPL-3.0
+   用途: 拆书与结构规划（舞台路线图 / 情节单元 / 章纲），M1 起由
+   adapters/harness.py 调用。由于其许可证为 GPL-3.0，本仓库整体采用
+   GPL-3.0-only 以保持兼容；引用其 prompt 或思路时同样按 GPL-3.0 履行。
+
+novelforge 与上述项目的名称、商标归各自作者所有。
